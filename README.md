@@ -21,8 +21,8 @@ A assinatura é debug, diferente da Play Store. Por isso a versão original prec
 Arquivos publicados em Releases:
 
 ```text
-com.offline.bible.noads.xapk  sha256:9def8632dc3cf8996dba4d4a73273be5e32c51881b82b1bcf7c80786ddee0f8c
-final-unsigned.apk            sha256:0c636353ca4e46878896fa42742509df68186d5277d89eaa8857fa01e30fa0a9
+com.offline.bible.noads.xapk  sha256:33e16071121e3a8b46276607d8a2849297c7ab7b0d71e9b8f160ff694e720b2a
+final-unsigned.apk            sha256:0570050a28357cfc62db0ea46d078c53c5d09a638bfe8584b1f18aeeb5a3fe66
 ```
 
 O XAPK passou em `unzip -tq`, os 20 APKs têm a mesma assinatura debug v2/v3, o `manifest.json` tem `total_size` coerente e o banco PT mantém SHA-256 `a170061e0b4a6482b69d35d8a79037bbf579d081c4436c930b364def31c0ef40`.
@@ -42,3 +42,7 @@ Versão validada no aparelho: abre pela Play Store? não. Abre pelo ícone, exib
 ## v1.5
 
 Corrige o crash tardio do HomeLightUsageManager (getString nula). Teste de 4 aberturas/retornos sem novos data_app_crash. Use esta versão.
+
+## v1.6
+
+Build arm64-v8a para Android 16: libmmkv 64-bit, sem aviso de ABI deprecated, sem tela Google Play, sem crashes em teste de 27s. Use esta versão.
