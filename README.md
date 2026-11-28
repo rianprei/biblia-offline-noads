@@ -21,8 +21,8 @@ A assinatura é debug, diferente da Play Store. Por isso a versão original prec
 Arquivos publicados em Releases:
 
 ```text
-com.offline.bible.noads.xapk  sha256:eefea0290732cd00b2ffa22b793f1ae8961189ed98749be46bb968266e167a28
-final-unsigned.apk            sha256:5acd617da0f4145144d1a8dc6e0b43d46da0ecef2aa5d7b1f709294193231cab
+com.offline.bible.noads.xapk  sha256:9def8632dc3cf8996dba4d4a73273be5e32c51881b82b1bcf7c80786ddee0f8c
+final-unsigned.apk            sha256:0c636353ca4e46878896fa42742509df68186d5277d89eaa8857fa01e30fa0a9
 ```
 
 O XAPK passou em `unzip -tq`, os 20 APKs têm a mesma assinatura debug v2/v3, o `manifest.json` tem `total_size` coerente e o banco PT mantém SHA-256 `a170061e0b4a6482b69d35d8a79037bbf579d081c4436c930b364def31c0ef40`.
@@ -38,3 +38,7 @@ Remove libpairipcore.so, libsigner.so e os 22 bytecode files PairIP do XAPK. A v
 ## v1.4
 
 Versão validada no aparelho: abre pela Play Store? não. Abre pelo ícone, exibe Bíblia em português, navega Gênesis 1 ↔ Gênesis 2, retorna do segundo plano sem novos crashes. Use esta versão.
+
+## v1.5
+
+Corrige o crash tardio do HomeLightUsageManager (getString nula). Teste de 4 aberturas/retornos sem novos data_app_crash. Use esta versão.
